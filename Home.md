@@ -1,3 +1,3 @@
-## Welcome to the GoTable
+## Welcome to GoTable
 
 GoTable is a high performance NoSQL database powered by [Go](http://golang.org/) and [RocksDB](http://rocksdb.org/). It's inspired by BigTable and Redis.
